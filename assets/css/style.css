@@ -69,3 +69,44 @@ footer .p-3 {
   align-items: center;
   justify-content: center;
 }
+
+/* Input group icon style */
+.input-group-text {
+  background: #fff;
+  border-right: 0;
+  border-radius: 0.5rem 0 0 0.5rem;
+  color: #6c757d;
+}
+.input-group .form-control {
+  border-left: 0;
+}
+
+/* Social buttons */
+.btn-social {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.45rem 0.9rem;
+  border-radius: 0.6rem;
+}
+.btn-social i {
+  font-size: 1.05rem;
+}
+
+/* smaller helper text */
+.login-card small {
+  display: block;
+  color: rgba(255,255,255,0.9);
+  margin-top: 0.35rem;
+  font-weight: 400;
+}
+
+/* subtle focus */
+.login-card .form-control:focus {
+  box-shadow: 0 0 0 0.15rem rgba(13,110,253,0.12);
+}
+
+/* adjust footer spacing when login centered */
+@media (max-width: 576px) {
+  .login-card { margin: 1rem; }
+}
