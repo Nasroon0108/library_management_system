@@ -50,16 +50,17 @@ $page_title = 'Login';
 
 <?php include 'includes/header.php'; ?>
 
-<div class="row justify-content-center">
-    <div class="col-md-6">
-        <div class="card">
+<div class="row justify-content-center login-center">
+    <div class="col-12 col-md-8 col-lg-6">
+        <div class="card login-card">
             <div class="card-header">
-                <h2 class="h4 mb-0">Login to Your Account</h2>
+                <h2 class="h4 mb-0">Welcome back</h2>
+                <small>Sign in to continue to LibraryMS</small>
             </div>
             <div class="card-body">
                 <?php showFlashMessage(); ?>
                 
-                <form method="POST" action="">
+                <form method="POST" action="" novalidate>
                     <div class="mb-3">
                         <label for="username" class="form-label">Username</label>
                         <input type="text" class="form-control" id="username" name="username" required 

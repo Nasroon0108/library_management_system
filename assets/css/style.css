@@ -24,3 +24,48 @@ footer {
 footer .p-3 {
   margin: 0;
 }
+
+/* Login form styles */
+.login-card {
+  max-width: 460px;
+  width: 100%;
+  margin: 2rem auto;
+  border: none;
+  border-radius: 0.75rem;
+  box-shadow: 0 10px 30px rgba(13, 110, 253, 0.08);
+  overflow: hidden;
+}
+
+.login-card .card-header {
+  background: linear-gradient(90deg, #0d6efd 0%, #0b5ed7 100%);
+  color: #fff;
+  padding: 1.25rem 1.5rem;
+}
+
+.login-card .card-header h2 {
+  color: #fff;
+  font-weight: 600;
+  margin: 0;
+}
+
+.login-card .card-body {
+  padding: 1.5rem;
+}
+
+.login-card .form-control {
+  border-radius: 0.5rem;
+  padding: 0.6rem 0.75rem;
+}
+
+.login-card .btn-primary {
+  border-radius: 0.6rem;
+  padding: 0.6rem 1rem;
+  font-weight: 600;
+}
+
+.login-center {
+  min-height: calc(100vh - 220px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
